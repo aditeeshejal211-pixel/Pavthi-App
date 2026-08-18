@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RECEIPT GENERATOR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="controls">
+      <h2>RECEIPT FORM</h2>
+
+      <label>ORGANIZATION NAME
+        <input id="orgName" type="text" value="TANISH HOME SOCIETY CULTURE COMMITTEE">
+      </label>
+
+      <label>DATE
+        <input id="date" type="date">
+      </label>
+
+      <label>RECEIPT NO.
+        <input id="serial" type="number" min="1">
+      </label>
+
+      <label>NAME
+        <input id="payer" type="text" placeholder="NAME">
+      </label>
+
+      <label>AMOUNT (₹)
+        <input id="amount" type="number" step="0.01" placeholder="AMOUNT" />
+      </label>
+
+      <label>BUILDING FLAT NO.
+        <input id="notes" type="text" placeholder="DETAILS">
+      </label>
+
+      <div class="buttons">
+        <button id="previewBtn">PREVIEW</button>
+        <button id="printBtn">PRINT / PDF</button>
+        <button id="downloadBtn">DOWNLOAD PDF</button>
+      </div>
+    </aside>
+
+    <main>
+      <div id="receipt" class="receipt">
+        <div class="header">
+          <div class="logo"> </div>
+          <div class="titles">
+            <div id="orgDisplay" class="org">TANISH HOME SOCIETY CULTURE COMMITTEE</div>
+            <div class="sub">DONATION RECEIPT</div>
+          </div>
+        </div>
+
+        <div class="body">
+          <div class="row"><span>DATE :</span> <span id="rDate">--/--/----</span></div>
+          <div class="row"><span>RECEIPT NO. :</span> <span id="rSerial">000</span></div>
+          <div class="row"><span>AMOUNT (₹) :</span> <span id="rAmount">0.00</span></div>
+          <div class="row"><span>DONOR :</span> <span id="rPayer">--</span></div>
+          <div class="row"><span>BUILDING FLAT NO. :</span> <span id="rNotes">--</span></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
